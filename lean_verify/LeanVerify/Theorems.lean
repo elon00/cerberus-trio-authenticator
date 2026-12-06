@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms cerberus_trio_authenticator_reentrancy_blocked
+#print axioms cerberus_trio_authenticator_underpaid_rejected
+#print axioms cerberus_trio_authenticator_zero_owner_rejected
+#print axioms cerberus_trio_authenticator_mint_preserves_cap
+#print axioms cerberus_trio_authenticator_mint_conserves_supply_diff
+end LeanVerify
